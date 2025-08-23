@@ -80,7 +80,7 @@
   }
   
   .template-card {
-    @apply relative bg-card border border-border rounded-xl p-6 transition-all duration-300 ease-out hover:bg-card-hover hover:-translate-y-2 cursor-pointer group;
+    @apply relative bg-card border border-border rounded-xl p-6 transition-all duration-300 ease-out hover:bg-card-hover hover:-translate-y-2 cursor-pointer;
     box-shadow: var(--shadow-card);
   }
   

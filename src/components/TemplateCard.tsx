@@ -9,7 +9,7 @@ interface TemplateCardProps {
 
 const TemplateCard = ({ title, description, image, category }: TemplateCardProps) => {
   return (
-    <div className="template-card">
+    <div className="template-card group">
       <div className="template-preview">
         <img 
           src={image} 
